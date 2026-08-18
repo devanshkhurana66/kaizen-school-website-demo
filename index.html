@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Kaizen School | Play & Primary School Bareilly</title>
+    <meta name="description"
+        content="Welcome to The Kaizen School, Bareilly. A modern play & primary school based on CBSE pattern. We believe in continuous improvement (Kaizen) and active learning.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <img src="assets/logo.png" alt="The Kaizen School Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand-name">THE KAIZEN</span>
+                    <span class="brand-sub">SCHOOL</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#corners" class="nav-link">Play Corners</a>
+                <a href="#events" class="nav-link">School Life</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#admissions" class="nav-link">Admissions</a>
+                <a href="#portal" class="nav-link portal-btn-nav">Parent Portal</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light" style="display: none;"></i>
+                </button>
+                <a href="#admissions" class="cta-btn-header">Enquire Now</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Play School & Primary Admissions Open</span>
+                </div>
+                <h1 class="hero-title">Continuous Improvement, <span class="text-gradient">Every Single Step.</span>
+                </h1>
+                <p class="hero-desc">At The Kaizen School, Bareilly, we believe in the philosophy of continuous
+                    improvement. We foster growth, curiosity, and coordination in toddlers and primary kids through
+                    active learning-by-doing.</p>
+                <div class="hero-motto-box">
+                    <i data-lucide="quote"></i>
+                    <p class="motto-text">"Playing, enjoying and learning every minute."</p>
+                </div>
+                <div class="hero-actions-group">
+                    <a href="#admissions" class="btn btn-primary">
+                        <span>Admissions Inquiry</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#portal" class="btn btn-secondary">
+                        <span>Parent Hub</span>
+                        <i data-lucide="heart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="glass-card hero-stats-overlay top-left animate-float-slow">
+                    <div class="stat-icon-wrapper blue">
+                        <i data-lucide="smile"></i>
+                    </div>
+                    <div>
+                        <div class="stat-num">CBSE</div>
+                        <div class="stat-lbl">Pattern Curriculum</div>
+                    </div>
+                </div>
+                <div class="glass-card hero-stats-overlay bottom-right animate-float">
+                    <div class="stat-icon-wrapper gold">
+                        <i data-lucide="heart-handshake"></i>
+                    </div>
+                    <div>
+                        <div class="stat-num">Toddler Pond</div>
+                        <div class="stat-lbl">Fun Water Play</div>
+                    </div>
+                </div>
+                <div class="main-hero-image-wrapper">
+                    <img src="assets/school_exterior.png" alt="The Kaizen School Bareilly Campus" class="main-hero-img"
+                        id="heroImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar-section">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <h3 class="stat-value">1:10</h3>
+                <p class="stat-label">Teacher-Student Ratio</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-value">8+</h3>
+                <p class="stat-label">Creative Learning Corners</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-value">Playgroup</h3>
+                <p class="stat-label">To Class 8th Education</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-value">100%</h3>
+                <p class="stat-label">Safe & Caring Environment</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Continuous Improvement</span>
+                <h2>Why Choose The Kaizen School?</h2>
+                <div class="section-bar"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual">
+                    <img src="assets/about_classroom.png" alt="Interactive Toddler Classroom" class="about-img"
+                        id="aboutImg">
+                    <div class="about-achievement-badge">
+                        <span class="num">Kaizen</span>
+                        <span class="lbl">Belief in Continuous Progress</span>
+                    </div>
+                </div>
+                <div class="about-text-content">
+                    <h3>Holistic Growth Through Active Stacking & Play</h3>
+                    <p>Established with a mission to implement early childhood development practices, The Kaizen School,
+                        Bareilly, integrates tactile play with the CBSE pattern. We guide children step-by-step to
+                        discover, create, and refine their cognitive capabilities in a warm, family-like ecosystem.</p>
+                    <div class="values-list">
+                        <div class="value-item">
+                            <div class="value-icon"><i data-lucide="toy-brick"></i></div>
+                            <div>
+                                <h4>Learning by Doing</h4>
+                                <p>We emphasize concrete discovery through toys, aids, and sensory blocks corners.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i data-lucide="music-4"></i></div>
+                            <div>
+                                <h4>Cultural & Physical Growth</h4>
+                                <p>Rhymes, rhythms, action songs, kids yoga, and pool activities keep spirits high.</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i data-lucide="shield-check"></i></div>
+                            <div>
+                                <h4>Utmost Child Safety</h4>
+                                <p>CCTV-monitored classrooms, child-friendly edges, and trained helpers at all times.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Play Corners / Academic Section -->
+    <section id="corners" class="academics-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Our Learning Spaces</span>
+                <h2>Developmental Play Corners</h2>
+                <p class="section-subtitle-text">We structure our learning spaces into dynamic corners, encouraging
+                    physical, logical, and creative intelligence.</p>
+                <div class="section-bar"></div>
+            </div>
+            <div class="programs-grid">
+                <!-- Corner 1 -->
+                <div class="program-card card-hover-effect">
+                    <div class="program-icon-box orange">
+                        <i data-lucide="toy-brick"></i>
+                    </div>
+                    <h3>Blocks Corner</h3>
+                    <span class="grade-span">Tactile & Spacial Intelligence</span>
+                    <p>Children stack, sort, and assemble wooden block structures, developing fine motor skills and
+                        size/shape identification.</p>
+                    <ul class="program-features">
+                        <li><i data-lucide="check"></i> Shape Categorization</li>
+                        <li><i data-lucide="check"></i> Fine Motor Coordination</li>
+                        <li><i data-lucide="check"></i> Structural Team Games</li>
+                    </ul>
+                </div>
+                <!-- Corner 2 -->
+                <div class="program-card card-hover-effect">
+                    <div class="program-icon-box blue">
+                        <i data-lucide="binary"></i>
+                    </div>
+                    <h3>Maths & Science Corner</h3>
+                    <span class="grade-span">Logical & Inquisitive Minds</span>
+                    <p>Engaging counting kits, abacus tools, color mixing boards, and tiny plant nurseries to stimulate
+                        scientific curiosity early.</p>
+                    <ul class="program-features">
+                        <li><i data-lucide="check"></i> Abacus & Counter Beads</li>
+                        <li><i data-lucide="check"></i> Nature & Flower Studies</li>
+                        <li><i data-lucide="check"></i> Sensory Color Boards</li>
+                    </ul>
+                </div>
+                <!-- Corner 3 -->
+                <div class="program-card card-hover-effect">
+                    <div class="program-icon-box green">
+                        <i data-lucide="palette"></i>
+                    </div>
+                    <h3>Art, Music & Yoga</h3>
+                    <span class="grade-span">Creative & Spiritual Expression</span>
+                    <p>Includes a painting stand, puppet theater for storytelling, rhythmic action songs, and simple
+                        kids yoga to build flexibility.</p>
+                    <ul class="program-features">
+                        <li><i data-lucide="check"></i> Storytelling Puppet Theater</li>
+                        <li><i data-lucide="check"></i> Painting & Hand Crafts</li>
+                        <li><i data-lucide="check"></i> Toddler Yoga & Pool Play</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Life / Timeline Section -->
+    <section id="events" class="events-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Timeline</span>
+                <h2>Kaizen School Activities</h2>
+                <div class="section-bar"></div>
+            </div>
+
+            <div class="event-filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Activities</button>
+                <button class="filter-btn" data-filter="cognitive">Cognitive & Logic</button>
+                <button class="filter-btn" data-filter="physical">Physical & Yoga</button>
+                <button class="filter-btn" data-filter="arts">Puppetry & Arts</button>
+            </div>
+
+            <div class="events-timeline" id="eventsTimeline">
+                <!-- Activity 1 -->
+                <div class="event-card-wrapper" data-category="cognitive">
+                    <div class="event-card glass-card">
+                        <div class="event-date">
+                            <span class="day">10</span>
+                            <span class="month">Aug</span>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-tag tag-academics">Cognitive</span>
+                            <h4>Blocks Stacking & Abacus Competition</h4>
+                            <p>An interactive afternoon testing kids on shape categorization, speed block building, and
+                                basic sensory math counters.</p>
+                            <div class="event-meta">
+                                <span><i data-lucide="clock"></i> 10:00 AM - 12:30 PM</span>
+                                <span><i data-lucide="map-pin"></i> Blocks Corner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Activity 2 -->
+                <div class="event-card-wrapper" data-category="physical">
+                    <div class="event-card glass-card">
+                        <div class="event-date">
+                            <span class="day">25</span>
+                            <span class="month">Aug</span>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-tag tag-sports">Physical</span>
+                            <h4>Toddlers' Play Pond Splash Gala</h4>
+                            <p>Fun water play, kickboards, and balance games in our customized safe toddler pool to
+                                boost physical agility.</p>
+                            <div class="event-meta">
+                                <span><i data-lucide="clock"></i> 09:30 AM - 11:30 AM</span>
+                                <span><i data-lucide="map-pin"></i> Toddler Swimming Pond</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Activity 3 -->
+                <div class="event-card-wrapper" data-category="arts">
+                    <div class="event-card glass-card">
+                        <div class="event-date">
+                            <span class="day">08</span>
+                            <span class="month">Sep</span>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-tag tag-arts">Puppetry & Arts</span>
+                            <h4>Panchatantra Stories Puppet Theater</h4>
+                            <p>A fun-filled storytelling session hosted in our puppet theater corner to build emotional
+                                intelligence and morals.</p>
+                            <div class="event-meta">
+                                <span><i data-lucide="clock"></i> 11:00 AM - 01:00 PM</span>
+                                <span><i data-lucide="map-pin"></i> Creative Puppet Theater</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Our Campus</span>
+                <h2>Campus Facilities Gallery</h2>
+                <div class="section-bar"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item card-hover-effect">
+                    <img src="assets/library.png" alt="Children's library" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Kids reading hub</h4>
+                        <p>Comfortable reading cushions and storybooks</p>
+                    </div>
+                </div>
+                <div class="gallery-item card-hover-effect">
+                    <img src="assets/science_lab.png" alt="Sensory lab corner" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Sensory Science Lab</h4>
+                        <p>Safe counting beads, scales, and abacus</p>
+                    </div>
+                </div>
+                <div class="gallery-item card-hover-effect">
+                    <img src="assets/sports_field.png" alt="Safe outdoor playground" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Outdoor Playground</h4>
+                        <p>Slides, swings, and kids tracking arena</p>
+                    </div>
+                </div>
+                <div class="gallery-item card-hover-effect">
+                    <img src="assets/computer_lab.png" alt="Toddler coding & logic station" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Computer Corner</h4>
+                        <p>Visual coding blocks and kids paint utilities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Form Stepper Section -->
+    <section id="admissions" class="admissions-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Admissions 2026-27</span>
+                <h2>Admissions Inquiry Portal</h2>
+                <p class="section-subtitle-text">Apply or submit an inquiry for classes up to Class 8th. Complete these
+                    3 steps, and our admin desk will contact you.</p>
+                <div class="section-bar"></div>
+            </div>
+
+            <div class="admissions-card glass-card">
+                <!-- Stepper Progress Bar -->
+                <div class="stepper-progress-wrapper">
+                    <div class="stepper-progress-line" id="stepperLine"></div>
+                    <div class="step-dot active" data-step="1" id="stepDot1">
+                        <span class="step-num-text">1</span>
+                        <span class="step-lbl">Child Details</span>
+                    </div>
+                    <div class="step-dot" data-step="2" id="stepDot2">
+                        <span class="step-num-text">2</span>
+                        <span class="step-lbl">Parent Details</span>
+                    </div>
+                    <div class="step-dot" data-step="3" id="stepDot3">
+                        <span class="step-num-text">3</span>
+                        <span class="step-lbl">Submit Info</span>
+                    </div>
+                </div>
+
+                <!-- Form wrapper -->
+                <form id="admissionsForm" class="admissions-form" novalidate>
+
+                    <!-- Step 1 Content -->
+                    <div class="form-step-content active" data-step="1" id="formStep1">
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="studentFirstName">Child's First Name *</label>
+                                <input type="text" id="studentFirstName" name="studentFirstName"
+                                    placeholder="e.g. Aarav" required>
+                                <span class="error-msg">Child's first name is required</span>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="studentLastName">Child's Last Name *</label>
+                                <input type="text" id="studentLastName" name="studentLastName" placeholder="e.g. Sharma"
+                                    required>
+                                <span class="error-msg">Child's last name is required</span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="studentDob">Date of Birth *</label>
+                                <input type="date" id="studentDob" name="studentDob" required>
+                                <span class="error-msg">Please select a valid date of birth</span>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="targetGrade">Target Class *</label>
+                                <select id="targetGrade" name="targetGrade" required>
+                                    <option value="" disabled selected>Select Class</option>
+                                    <option value="playgroup">Playgroup / Toddlers</option>
+                                    <option value="nursery">Nursery / KG</option>
+                                    <option value="class-1-5">Primary (Class 1 to 5)</option>
+                                    <option value="class-6-8">Upper Primary (Class 6 to 8)</option>
+                                </select>
+                                <span class="error-msg">Please select a class</span>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <div></div>
+                            <button type="button" class="btn btn-primary btn-next-step" id="btnNext1">
+                                <span>Next Step</span>
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 Content -->
+                    <div class="form-step-content" data-step="2" id="formStep2">
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="parentName">Parent / Guardian Name *</label>
+                                <input type="text" id="parentName" name="parentName" placeholder="e.g. Ramesh Sharma"
+                                    required>
+                                <span class="error-msg">Parent's name is required</span>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="parentRelation">Relationship *</label>
+                                <select id="parentRelation" name="parentRelation" required>
+                                    <option value="" disabled selected>Select Relationship</option>
+                                    <option value="father">Father</option>
+                                    <option value="mother">Mother</option>
+                                    <option value="guardian">Guardian</option>
+                                </select>
+                                <span class="error-msg">Relationship is required</span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="parentEmail">Email Address *</label>
+                                <input type="email" id="parentEmail" name="parentEmail"
+                                    placeholder="e.g. ramesh@mail.com" required>
+                                <span class="error-msg">Enter a valid email address</span>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="parentPhone">Phone Number *</label>
+                                <input type="tel" id="parentPhone" name="parentPhone" placeholder="e.g. +919012922336"
+                                    required>
+                                <span class="error-msg">Enter a valid 10-digit phone number</span>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary btn-prev-step" id="btnPrev2">
+                                <i data-lucide="chevron-left"></i>
+                                <span>Previous</span>
+                            </button>
+                            <button type="button" class="btn btn-primary btn-next-step" id="btnNext2">
+                                <span>Next Step</span>
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 Content -->
+                    <div class="form-step-content" data-step="3" id="formStep3">
+                        <div class="terms-acceptance">
+                            <i data-lucide="info" class="info-icon"></i>
+                            <p>By submitting this form, you authorize The Kaizen School admissions cell to register this
+                                inquiry and reach out using the contact details provided.</p>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-12">
+                                <label for="parentMessage">Message / Specific Inquiry Details (Optional)</label>
+                                <textarea id="parentMessage" name="parentMessage" rows="4"
+                                    placeholder="Let us know if you have specific queries regarding classroom activities, timings, pool activities, transport etc."></textarea>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary btn-prev-step" id="btnPrev3">
+                                <i data-lucide="chevron-left"></i>
+                                <span>Previous</span>
+                            </button>
+                            <button type="submit" class="btn btn-primary btn-submit" id="btnFormSubmit">
+                                <span>Submit Inquiry</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Success State Overlay -->
+                <div class="form-success-overlay" id="formSuccessOverlay">
+                    <div class="success-message-card">
+                        <div class="success-icon-wrapper">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <h3>Inquiry Received!</h3>
+                        <p>Thank you for choosing The Kaizen School. We have registered your inquiry. Confirmation has
+                            been sent to <strong id="successEmailPlaceholder">your email</strong>. Our admin desk will
+                            call you shortly.</p>
+                        <button type="button" class="btn btn-primary" id="btnResetForm">Submit Another Inquiry</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parent Virtual Portal Section -->
+    <section id="portal" class="portal-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Kaizen Portal</span>
+                <h2>Interactive Parent Portal Mockup</h2>
+                <p class="section-subtitle-text">Continuous communication is key. Experience a simulated parent login
+                    dashboard showing daily updates.</p>
+                <div class="section-bar"></div>
+            </div>
+
+            <div class="portal-dashboard-card glass-card" id="portalCard">
+                <!-- Logged Out View -->
+                <div class="portal-logged-out" id="portalLoggedOut">
+                    <div class="portal-login-illustration">
+                        <i data-lucide="heart" class="shield-pulse"></i>
+                    </div>
+                    <h3>Secure Parent Portal</h3>
+                    <p>Enter the secure portal to view grades, daily activity remarks, attendance, fee statuses, and
+                        direct messages from the class teacher.</p>
+                    <button type="button" class="btn btn-primary btn-login-mock" id="btnLoginMock">
+                        <span>Access Parent Portal Dashboard</span>
+                        <i data-lucide="log-in"></i>
+                    </button>
+                </div>
+
+                <!-- Logged In View (Hidden by default) -->
+                <div class="portal-logged-in" id="portalLoggedIn" style="display: none;">
+                    <div class="portal-header-dashboard">
+                        <div class="student-profile-summary">
+                            <div class="avatar-circle">
+                                <span>AS</span>
+                            </div>
+                            <div>
+                                <h4 class="student-name">Aarav Sharma</h4>
+                                <span class="student-meta">Class 2-B | Roll No: 08 | Primary Block</span>
+                            </div>
+                        </div>
+                        <div class="portal-dashboard-actions">
+                            <span class="badge badge-success"><span class="badge-dot"></span> Parent Account
+                                Active</span>
+                            <button class="btn-logout" id="btnLogoutMock" title="Logout"><i
+                                    data-lucide="log-out"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="portal-body-grid">
+                        <!-- Card 1: Attendance & Grade Tracker -->
+                        <div class="dashboard-widget card-white">
+                            <div class="widget-header">
+                                <h5>Term Progress</h5>
+                                <i data-lucide="bar-chart-2"></i>
+                            </div>
+                            <div class="metric-row">
+                                <div class="metric-circle-box">
+                                    <div class="metric-val-large">A+</div>
+                                    <div class="metric-lbl">Activities Rank</div>
+                                </div>
+                                <div class="metric-circle-box">
+                                    <div class="metric-val-large">98%</div>
+                                    <div class="metric-lbl">Attendance</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Today's Schedule -->
+                        <div class="dashboard-widget card-white">
+                            <div class="widget-header">
+                                <h5>Today's Activities</h5>
+                                <i data-lucide="calendar"></i>
+                            </div>
+                            <ul class="timetable-list">
+                                <li>
+                                    <span class="time-block">09:00 AM</span>
+                                    <span class="subject-block">Finger Painting (Arts Corner)</span>
+                                </li>
+                                <li>
+                                    <span class="time-block">10:30 AM</span>
+                                    <span class="subject-block">Storytelling (Puppet Corner)</span>
+                                </li>
+                                <li>
+                                    <span class="time-block">12:30 PM</span>
+                                    <span class="subject-block">Kids Pool Splashing Activities</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Card 3: Notice Board -->
+                        <div class="dashboard-widget card-white col-span-2">
+                            <div class="widget-header">
+                                <h5>Teacher's Remarks & Notices</h5>
+                                <i data-lucide="bell"></i>
+                            </div>
+                            <div class="notice-item active-notice">
+                                <div class="notice-tag">Remarks</div>
+                                <div>
+                                    <h6>Aarav showed excellent coordination in building block layouts today and helped
+                                        clean up the corner.</h6>
+                                    <p class="time">3 hours ago • Class Teacher: Mrs. Gupta</p>
+                                </div>
+                            </div>
+                            <div class="notice-item">
+                                <div class="notice-tag tag-sports">Notice</div>
+                                <div>
+                                    <h6>Swimming pond active tomorrow. Please send kids swimming trunks and towels.</h6>
+                                    <p class="time">1 day ago • Sports Cell</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col col-brand">
+                <div class="logo-area">
+                    <img src="assets/logo.png" alt="The Kaizen School Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="brand-name">THE KAIZEN</span>
+                        <span class="brand-sub">SCHOOL</span>
+                    </div>
+                </div>
+                <p class="footer-brand-text">Fostering continuous improvement and learning. A safe CBSE-pattern play and
+                    primary school based in Bareilly.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#corners">Play Corners</a></li>
+                    <li><a href="#events">School Life</a></li>
+                    <li><a href="#admissions">Admissions Cell</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Campus Info</h4>
+                <ul class="footer-links">
+                    <li><a href="#corners">Blocks Corner</a></li>
+                    <li><a href="#corners">Maths & Science</a></li>
+                    <li><a href="#corners">Art & Music</a></li>
+                    <li><a href="#events">Kids Pool & Yoga</a></li>
+                    <li><a href="#admissions">Join Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-contact" id="footerContact">
+                <h4>Contact Details</h4>
+                <p class="contact-desc">Drop by our school campus or contact us directly.</p>
+                <ul class="contact-list">
+                    <li>
+                        <i data-lucide="map-pin"></i>
+                        <span>48, Jagrati Nagar, Badaun Road, Opposite Kargaina Police Chowki, Bareilly, Uttar Pradesh –
+                            243001</span>
+                    </li>
+                    <li>
+                        <i data-lucide="phone"></i>
+                        <span>+91-9012922336, +91-9012922334</span>
+                    </li>
+                    <li>
+                        <i data-lucide="mail"></i>
+                        <span>raj01281@rediffmail.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 The Kaizen School. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "the-kaizen-school",
+  "version": "1.0.0",
+  "description": "The Kaizen School Bareilly website",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npx -y serve -l 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
